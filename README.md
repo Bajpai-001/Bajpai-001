@@ -17,13 +17,26 @@
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Bajpai-001/Bajpai-001/output/github-contribution-grid-snake-dark.svg" />
+<h2>🌱 My contribution ecosystem</h2>
 
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Bajpai-001/Bajpai-001/output/github-contribution-grid-snake.svg" />
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Bajpai-001/Bajpai-001/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Bajpai-001/Bajpai-001/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub contribution snake"
+      src="https://raw.githubusercontent.com/Bajpai-001/Bajpai-001/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
+</p>
 
-  <img alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/Bajpai-001/Bajpai-001/output/github-contribution-grid-snake.svg" />
-</picture>
+---
+
+
+<p align="center"><i>⭐️ From <a href="https://github.com/Bajpai-001/Bajpai-001">Bajpai-001</a></i></p>
